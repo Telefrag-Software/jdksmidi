@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 3.0 FATAL_ERROR)
+cmake_minimum_required(VERSION 3.5...4.2.1 FATAL_ERROR)
 
 option(JDKSMIDI_BUILD_UTILITIES "Enables building of utility applications." OFF)
 option(JDKSMIDI_BUILD_TESTS "Enables building of test applications." OFF)
