@@ -42,7 +42,6 @@
 #ifndef JDKSMIDI_MSG_H
 #define JDKSMIDI_MSG_H
 
-#include "jdksmidi/midi.h"
 #include "jdksmidi/tempo.h"
 #include "jdksmidi/sysex.h"
 

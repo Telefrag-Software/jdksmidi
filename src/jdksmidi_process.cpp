@@ -26,6 +26,7 @@
 // www.vmgames.com vrm@vmgames.com
 //
 
+#include "jdksmidi/utils.h"
 #include "jdksmidi/world.h"
 #include "jdksmidi/process.h"
 

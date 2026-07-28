@@ -43,9 +43,8 @@ class MIDIDriverAlsa : public MIDIDriver
 
     MIDIDriverAlsa( const char *szClientName = NULL, int queue_size = Defaults::Queue_Length );
 
-    virtual ~MIDIDriverAlsa()
-    {
-    } // destructor moved to MIDIDriver.h by NC
+    // destructor moved to MIDIDriver.h by NC
+    ~MIDIDriverAlsa() override;
 
     /// <Summary>
     /// Creates a background thread to pump MIDI events
@@ -110,12 +109,12 @@ class MIDIDriverAlsa : public MIDIDriver
   protected:
     bool HardwareMsgOut( const jdksmidi::MIDITimedBigMessage &msg );
 
-    // RtMidiIn*		        m_pMidiIn;
-    // RtMidiOut*	        m_pMidiOut;
+    RtMidiIn * m_pMidiIn;
+    RtMidiOut * m_pMidiOut;
     std::future<bool> m_bgTaskResult;
 
-    std::thread *m_pThread;
-    // std::string	 m_strClientName;
+    std::thread * m_pThread;
+    std::string m_strClientName;
 };
 
 } // namespace jdksmidi

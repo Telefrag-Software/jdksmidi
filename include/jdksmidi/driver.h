@@ -81,7 +81,7 @@ class MIDIDriver : public MIDITick
     MIDIDriver( int queue_size );
 
     /// The destructor frees the memory allocated for the MIDIQueue.\ Eventual MIDIProcessor pointer are not owned.
-    virtual ~MIDIDriver();
+    ~MIDIDriver() override;
 
     /// Empties the in and out MIDIQueue and the MIDIMatrix
     virtual void Reset();

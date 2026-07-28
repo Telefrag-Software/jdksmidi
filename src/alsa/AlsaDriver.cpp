@@ -22,7 +22,7 @@
 
 //#include "RtMidi.h"
 #include "jdksmidi/AlsaDriver.h"
-#include "MidiTimer.h"
+#include "jdksmidi/MidiTimer.h"
 
 namespace jdksmidi
 {
@@ -150,12 +150,11 @@ bool AlsaDriverThreadProc( MIDIDriverAlsa *pAlsaDriver, int nTimerResMS )
     unsigned int nElapsed, nTimeToSleep;
     while ( true )
     {
-        nBefore = MidiTimer::CurrentTimeOffset();
+        nBefore = std::chrono::duration_cast<std::chrono::milliseconds>(CFugue::MidiTimer::Now().time_since_epoch()).count();
 
-        if ( pAlsaDriver->TimeTick( nBefore ) == false )
-            break;
+        pAlsaDriver->TimeTick( nBefore );
 
-        nAfter = MidiTimer::CurrentTimeOffset();
+        nAfter = std::chrono::duration_cast<std::chrono::milliseconds>(CFugue::MidiTimer::Now().time_since_epoch()).count();
 
         nElapsed = nAfter - nBefore;
 

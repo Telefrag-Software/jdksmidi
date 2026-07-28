@@ -39,6 +39,7 @@
 // MODIFIED by N. Cassetta  ncassetta@tiscali.it
 //
 
+#include "jdksmidi/utils.h"
 #include "jdksmidi/world.h"
 #include "jdksmidi/sysex.h"
 #include "jdksmidi/msg.h"

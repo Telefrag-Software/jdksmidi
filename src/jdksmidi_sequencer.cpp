@@ -31,6 +31,7 @@
 // search /* NC */ for modifies
 //
 
+#include "jdksmidi/utils.h"
 #include "jdksmidi/world.h"
 #include "jdksmidi/sequencer.h"
 

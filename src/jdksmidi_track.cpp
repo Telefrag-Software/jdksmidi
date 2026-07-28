@@ -39,9 +39,9 @@
 // MODIFIED by N. Cassetta  ncassetta@tiscali.it
 //
 
+#include "jdksmidi/utils.h"
 #include "jdksmidi/world.h"
 #include "jdksmidi/track.h"
-
 #include "jdksmidi/matrix.h"
 
 #ifndef DEBUG_MDTRACK
